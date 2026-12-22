@@ -10,6 +10,7 @@ Most of this code is private. The projects below are public.
 
 ## Public projects
 
+- [efcore-postgres-outbox](https://github.com/gennadiySinigur/efcore-postgres-outbox): a transactional outbox for EF Core and PostgreSQL, tested against a real database
 - [food-app-angular](https://github.com/gennadiySinigur/food-app-angular): a recipe app with Auth0 login, built with Angular and RxJS
 - [food-api](https://github.com/gennadiySinigur/food-api): its REST API, built with Spring Boot and tested in CI against MySQL
 
