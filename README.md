@@ -1,16 +1,24 @@
-## Hi there 👋
+I'm a full-stack engineer at INDRIVO in Chișinău, Moldova. I build fintech and govtech systems, mostly with .NET on the backend and React on the frontend.
 
-<!--
-**gennadiySinigur/gennadiySinigur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work on
 
-Here are some ideas to get you started:
+- National fintech and govtech platforms
+- Instant payments (MIA), ISO 20022 messages and IBAN validation
+- Integrations with Moldova's government services: MPass, MSign and MConnect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of this code is private. The projects below are public.
+
+## Public projects
+
+- [food-app-angular](https://github.com/gennadiySinigur/food-app-angular): a recipe app with Auth0 login, built with Angular and RxJS
+- [food-api](https://github.com/gennadiySinigur/food-api): its REST API, built with Spring Boot and tested in CI against MySQL
+
+## Stack
+
+**Backend:** C#, .NET, NestJS, PostgreSQL
+
+**Frontend:** TypeScript, React, Next.js, Vue, Nuxt, Angular
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/gennadiy-sinigur-18302a227/)
